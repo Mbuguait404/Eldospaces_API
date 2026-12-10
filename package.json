@@ -1,0 +1,78 @@
+{
+  "name": "eldospaces-backend",
+  "version": "0.1.0",
+  "description": "EldoSpaces marketplace API",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "nest build",
+    "start": "node dist/main.js",
+    "dev": "nest start --watch",
+    "start:dev": "nest start --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "jest --runInBand",
+    "test:e2e": "jest --runInBand --config test/jest-e2e.json",
+    "seed": "node dist/scripts/seed-dev.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@nestjs/common": "11.2.8",
+    "@nestjs/core": "11.2.8",
+    "@nestjs/mongoose": "11.0.4",
+    "@nestjs/platform-express": "11.2.8",
+    "@nestjs/swagger": "11.4.7",
+    "@nestjs/throttler": "6.7.1",
+    "argon2": "0.45.1",
+    "class-transformer": "0.5.1",
+    "class-validator": "0.15.1",
+    "cookie-parser": "1.4.7",
+    "google-auth-library": "10.9.1",
+    "helmet": "8.3.0",
+    "mongoose": "9.11.4",
+    "multer": "2.5.0",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "slugify": "1.6.9"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "11.0.24",
+    "@nestjs/testing": "11.2.8",
+    "@types/cookie-parser": "1.4.10",
+    "@types/express": "5.0.6",
+    "@types/jest": "30.0.0",
+    "@types/multer": "2.3.0",
+    "@types/node": "26.6.5",
+    "@types/supertest": "7.2.1",
+    "jest": "30.5.2",
+    "mongodb-memory-server": "11.3.0",
+    "supertest": "7.3.1",
+    "ts-jest": "29.4.15",
+    "typescript": "6.0.3"
+  },
+  "private": true,
+  "jest": {
+    "moduleFileExtensions": [
+      "js",
+      "json",
+      "ts"
+    ],
+    "rootDir": "src",
+    "testRegex": ".*\\.spec\\.ts$",
+    "transform": {
+      "^.+\\.ts$": [
+        "ts-jest",
+        {
+          "diagnostics": false
+        }
+      ]
+    },
+    "testEnvironment": "node"
+  },
+  "overrides": {
+    "multer": "2.5.0",
+    "@nestjs/swagger": {
+      "js-yaml": "^5.5.0"
+    }
+  }
+}
